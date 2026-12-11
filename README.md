@@ -1,5 +1,5 @@
 # hospital
-nome: Gabriel Duarte 
+nome: Gabriel Duarte de Lima 
 Antonio Diógenes Bezerra Daltro 
 Antonio Reniê Bezerra Satiro Clementino
 Alex Ryan Frutuoso de Menezes 
